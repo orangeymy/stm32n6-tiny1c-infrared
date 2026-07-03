@@ -1,0 +1,16 @@
+* text=auto
+
+*.c text eol=lf
+*.h text eol=lf
+*.s text eol=lf
+*.ld text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.ioc text eol=lf
+*.project text eol=lf
+*.cproject text eol=lf
+*.prefs text eol=lf
+*.launch text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+
